@@ -1,0 +1,12 @@
+Image assets downloaded from Unsplash (images.unsplash.com), 2026-12-09:
+- hero_architecture.jpg: photo-1600607687939-ce8a6c25118c
+- project_serene.jpg: photo-1600210492486-724fe5c67fb0
+- project_verdant.jpg: photo-1600566753086-00f18fb6b3ea
+- project_atelier.jpg: photo-1600607687920-4e2a09cf159d
+- project_horizon.jpg: photo-1600566753190-17f0baa2a6c3
+- interior_living.jpg: photo-1600607687939-ce8a6c25118c
+- avatar_1.jpg: photo-1500648767791-00dcc994a43e
+- avatar_2.jpg: photo-1534528741775-53994a69daeb
+- avatar_3.jpg: photo-1506794778202-cad84cf45f1d
+
+Lottie animation: https://assets10.lottiefiles.com/packages/lf20_jbrw3hcz.json
